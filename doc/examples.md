@@ -7,7 +7,7 @@
 #### Mounting the repository share
 
 ```bash
-scudum mount
+PASSWORD=<password> scudum mount
 ```
 
 #### Building and deploying to repository

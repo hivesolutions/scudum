@@ -4,7 +4,7 @@
 ORIGIN=${ORIGIN-//files.hive/builds}
 TARGET=${TARGET-/mnt/builds}
 USERNAME=${USERNAME-bot}
-PASSWORD=${PASSWORD-anonymous}
+PASSWORD=${PASSWORD?the password of the storage is required}
 
 DIR=$(dirname $(readlink -f ${BASH_SOURCE[0]}))
 

@@ -176,7 +176,7 @@ and then deploy it to the repository one should issue.
 
 ```bash
 scu install scudum-tools cifs-utils
-scudum install && scudum mount
+scudum install && PASSWORD=<password> scudum mount
 KVARIANT=basic DEPLOY=1 scudum make.iso
 ```
 
@@ -187,7 +187,7 @@ and then start building the image under the proper context directory.
 git clone --depth 1 https://github.com/hivesolutions/scudum.git
 cd scudum/examples/docker
 scu install scudum-tools cifs-utils
-scudum install && scudum mount
+scudum install && PASSWORD=<password> scudum mount
 KVARIANT=basic DEPLOY=1 scudum make.iso
 cd ../../.. && rm -rf scudum
 ```
@@ -198,7 +198,7 @@ To build a Raspberry Pi 2 version of the armor example one should use:
 git clone --depth 1 https://github.com/hivesolutions/scudum.git
 cd scudum/examples/docker
 scu install scudum-tools cifs-utils
-ARCH=arm7 scudum install && scudum mount
+ARCH=arm7 scudum install && PASSWORD=<password> scudum mount
 KVARIANT=rasp2 DEPLOY=1 scudum make.rasp
 cd ../../.. && rm -rf scudum
 ```

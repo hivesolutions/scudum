@@ -112,6 +112,8 @@ jobs:
         run: |
           apt-get install -y -q cifs-utils
           scudum mount
+        env:
+          PASSWORD: ${{ secrets.NAS_PASSWORD }}
 
       - name: Build image
         run: |
