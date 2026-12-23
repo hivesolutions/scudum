@@ -4,7 +4,6 @@
 export DATA_ORIGIN=${DATA_ORIGIN-//ipv4.files.hive/data}
 export DATA_TARGET=${DATA_TARGET-/data}
 export DATA_USERNAME=${DATA_USERNAME-bot_admin}
-export DATA_PASSWORD=${DATA_PASSWORD-anonymous}
 export ARMOR_SERVER=${ARMOR_SERVER-netius}
 export ARMOR_HOST=${ARMOR_HOST-0.0.0.0}
 export ARMOR_PORT=${ARMOR_PORT-8080}
@@ -15,6 +14,8 @@ export ARMOR_TINY_PATH=${ARMOR_TINY_PATH-$DATA_TARGET/tiny/armor.json}
 set -e
 
 source /etc/environ
+
+export DATA_PASSWORD=${DATA_PASSWORD?the password of the storage is required in /etc/environ}
 
 # Retry function: retries a command up to MAX_RETRIES times with RETRY_DELAY
 # seconds between attempts, allows for a command to fail and be retried.
