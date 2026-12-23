@@ -35,7 +35,7 @@ retry() {
     done
 }
 
-mkdir -p $DATA_TARGET && retry mount -t cifs -o vers=1.0,username=$DATA_USERNAME,password=$DATA_PASSWORD $DATA_ORIGIN $DATA_TARGET
+mkdir -p $DATA_TARGET && retry mount -t cifs -o vers=3.0,username=$DATA_USERNAME,password=$DATA_PASSWORD $DATA_ORIGIN $DATA_TARGET
 
 retry pip install --quiet netius tinydb armord
 
