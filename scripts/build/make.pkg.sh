@@ -77,7 +77,8 @@ fi
 if [ "$DEPLOY" == "1" ]; then
     rm -rf $TARGET/$FILE
     mkdir -pv $TARGET && mv -v $PKG_DIR $TARGET
-    ln -svf $FILE $TARGET/$FILE_LATEST
+    rm -rf $TARGET/$FILE_LATEST
+    cp -rp $TARGET/$FILE $TARGET/$FILE_LATEST
 fi
 
 rm -rv $SCUDUM/images

@@ -124,8 +124,8 @@ fi
 if [ "$DEPLOY" == "1" ]; then
     mkdir -pv $TARGET && mv -v $FILE $TARGET
     if [ "$BASIC" == "1" ]; then mv -v $FILE_BASIC $TARGET; fi
-    ln -svf $FILE $TARGET/$FILE_LATEST
-    if [ "$BASIC" == "1" ]; then ln -svf $FILE_BASIC $TARGET/$FILE_BASIC_LATEST; fi
+    ln -vf $TARGET/$FILE $TARGET/$FILE_LATEST
+    if [ "$BASIC" == "1" ]; then ln -vf $TARGET/$FILE_BASIC $TARGET/$FILE_BASIC_LATEST; fi
 fi
 
 rm -rv $SCUDUM/images

@@ -29,5 +29,4 @@ mkdir -pv $TARGET
 mv -fv $FILE $TARGET
 
 cd $TARGET
-rm -fv $LATEST
-ln -svf $FILE $LATEST
+ln -vf $FILE $LATEST

@@ -167,7 +167,7 @@ fi
 
 if [ "$DEPLOY" == "1" ]; then
     mkdir -pv $TARGET && mv -v $FILE $TARGET
-    ln -svf $FILE $TARGET/$FILE_LATEST
+    ln -vf $TARGET/$FILE $TARGET/$FILE_LATEST
 fi
 
 rm -rv $SCUDUM/images
